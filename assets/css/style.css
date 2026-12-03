@@ -2494,20 +2494,20 @@ nav.og-breadcrumbs a:focus-visible {
   text-underline-offset: 3px;
 }
 
-/* Homepage Good to know: reuse the approved FAQ rules on Custom Trips and Concierge. */
-body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-wrap {
+/* Homepage Good to know: shared product FAQ treatment. */
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-wrap {
   width: min(900px, calc(100% - 36px));
 }
 
-body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-list {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-list {
   border-top: 1px solid var(--line);
 }
 
-body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-item {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item {
   border-bottom: 1px solid var(--line);
 }
 
-body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-item summary {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item summary {
   position: relative;
   cursor: pointer;
   list-style: none;
@@ -2516,11 +2516,11 @@ body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-item summary {
   font-weight: 850;
 }
 
-body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-item summary::-webkit-details-marker {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item summary::-webkit-details-marker {
   display: none;
 }
 
-body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-item summary::after {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item summary::after {
   content: "+";
   position: absolute;
   right: 4px;
@@ -2530,25 +2530,25 @@ body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-item summary::after 
   font-weight: 500;
 }
 
-body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-item[open] summary::after {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item[open] summary::after {
   content: "−";
 }
 
-body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-answer {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-answer {
   max-width: 760px;
   padding: 0 48px 22px 0;
   color: var(--muted);
 }
 
-body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-answer p {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-answer p {
   margin: 0;
 }
 
 /* Match the Homepage section rhythm and heading grid, without loading home-only CSS. */
-body:is(.custom-trip-page, .concierge-v2) .faq-section {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section {
   padding: 108px 0;
 }
-body:is(.custom-trip-page, .concierge-v2) .faq-section .section-head {
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .section-head {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.7fr);
   gap: 48px;
@@ -2556,21 +2556,21 @@ body:is(.custom-trip-page, .concierge-v2) .faq-section .section-head {
   margin-bottom: 48px;
 }
 @media (max-width: 920px) {
-  body:is(.custom-trip-page, .concierge-v2) .faq-section { padding: 82px 0; }
-  body:is(.custom-trip-page, .concierge-v2) .faq-section .section-head { grid-template-columns: 1fr; gap: 14px; }
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section { padding: 82px 0; }
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .section-head { grid-template-columns: 1fr; gap: 14px; }
 }
 @media (max-width: 650px) {
-  body:is(.custom-trip-page, .concierge-v2) .faq-section { padding: 68px 0; }
-  body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-wrap {
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section { padding: 68px 0; }
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-wrap {
     width: min(900px, calc(100% - 32px));
   }
 
-  body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-item summary {
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item summary {
     padding: 21px 42px 21px 0;
     font-size: 1rem;
   }
 
-  body:is(.custom-trip-page, .concierge-v2) .faq-section .faq-answer {
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-answer {
     padding-right: 20px;
   }
 }
