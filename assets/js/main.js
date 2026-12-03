@@ -217,7 +217,7 @@ if (siteHeader) {
   window.matchMedia("(max-width: 920px)").addEventListener("change", () => setMobileMenu(false));
 
   const currentNavPath = window.location.pathname.replace(/\/$/, "") || "/";
-  siteHeader.querySelectorAll(".navlinks a, .mobile-menu a").forEach((link) => {
+  siteHeader.querySelectorAll(".navlinks a:not(.site-nav-cta), .mobile-menu a:not(.site-nav-cta)").forEach((link) => {
     const url = new URL(link.href, window.location.href);
     const linkPath = url.pathname.replace(/\/$/, "") || "/";
     if (url.origin !== window.location.origin || linkPath === "/") return;
