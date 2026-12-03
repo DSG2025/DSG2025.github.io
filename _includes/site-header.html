@@ -2,39 +2,60 @@
 <div class="wrap nav">
 <a class="brand brand-logo-lockup" href="/"><span class="brand-name-line"><span class="brand-og-mark"><img src="/favicon-512x512.png" width="512" height="512" alt="OG" decoding="async" /></span><span class="brand-saigon">SAIGON</span></span></a>
 <nav aria-label="Primary navigation" class="navlinks">
-<div class="nav-exp-group" data-exp-group>
-<a class="nav-exp-top" href="/experiences/">Experiences</a>
-<button type="button" class="nav-exp-toggle" data-exp-toggle aria-controls="desktopExperiencesMenu" aria-expanded="false" aria-label="Show Experiences options"><svg class="nav-exp-chevron" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<div class="nav-exp-panel" id="desktopExperiencesMenu" data-exp-panel hidden>
-<a href="/experiences/" class="nav-exp-item"><span class="nav-exp-item-title">All Experiences</span><small>See all private experiences</small></a>
-<a href="/experiences/cu-chi-tunnels/" class="nav-exp-item"><span class="nav-exp-item-title">Cu Chi Tunnels</span><small>History with a local perspective</small></a>
-<a href="/experiences/cu-chi-war-museum/" class="nav-exp-item"><span class="nav-exp-item-title">Cu Chi + War Museum</span><small>A full day of war history</small></a>
-<a href="/experiences/hidden-saigon/" class="nav-exp-item"><span class="nav-exp-item-title">Hidden Saigon</span><small>Local life, history and food</small></a>
+<div class="site-nav-group" data-nav-group>
+  <button type="button" class="site-nav-toggle" data-nav-toggle aria-controls="desktopExperiencesMenu" aria-expanded="false">
+    Experiences <svg class="site-nav-chevron" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="site-nav-panel" id="desktopExperiencesMenu" data-nav-panel hidden>
+    <a href="/experiences/" class="site-nav-item"><span class="site-nav-item-title">All Experiences</span><small>See all private experiences</small></a>
+    <a href="/experiences/saigon-city-tour/" class="site-nav-item"><span class="site-nav-item-title">Saigon City Tour</span><small>Explore Saigon through local eyes</small></a>
+    <a href="/custom-trip/" class="site-nav-item"><span class="site-nav-item-title">Custom Trips</span><small>Private days and multi-day trips shaped around you</small></a>
+    <a href="/experiences/cu-chi-tunnels/" class="site-nav-item"><span class="site-nav-item-title">Cu Chi Tunnels</span><small>History with a local perspective</small></a>
+    <a href="/experiences/cu-chi-war-museum/" class="site-nav-item"><span class="site-nav-item-title">Cu Chi + War Museum</span><small>A full day of war history</small></a>
+    <a href="/experiences/hidden-saigon/" class="site-nav-item"><span class="site-nav-item-title">Hidden Saigon</span><small>Local life, history and food</small></a>
+  </div>
 </div>
+<div class="site-nav-group" data-nav-group>
+  <button type="button" class="site-nav-toggle" data-nav-toggle aria-controls="desktopServicesMenu" aria-expanded="false">
+    Services <svg class="site-nav-chevron" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="site-nav-panel" id="desktopServicesMenu" data-nav-panel hidden>
+    <a href="/transport/" class="site-nav-item"><span class="site-nav-item-title">Transport</span><small>Airport pickup, Fast Track &amp; private transfers</small></a>
+    <a href="/concierge/" class="site-nav-item"><span class="site-nav-item-title">Concierge</span><small>Personal assistance &amp; business visitor support</small></a>
+  </div>
 </div>
-<a href="/custom-trip/">Custom Trips</a>
-<a href="/transport/">Transport</a>
 <a href="/stories/">Stories</a>
 <a href="/about/">About</a>
+<a class="btn primary site-nav-cta" href="/custom-trip/#trip-builder">Build My Own Day</a>
 </nav>
-<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation menu" class="menu-btn" data-menu-btn="">Menu</button>
+<button type="button" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open navigation menu" class="menu-btn" data-menu-btn>Menu</button>
 </div>
-<div class="wrap mobile-menu" data-mobile-menu="" id="mobileMenu" role="navigation" aria-label="Mobile navigation">
-<div class="mobile-exp-group" data-exp-group>
-<div class="mobile-exp-row">
-<a href="/experiences/" class="mobile-exp-top">Experiences</a>
-<button type="button" class="mobile-exp-toggle" data-exp-toggle aria-controls="mobileExperiencesMenu" aria-expanded="false" aria-label="Show Experiences options"><svg class="nav-exp-chevron" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<nav class="wrap mobile-menu" data-mobile-menu id="mobileMenu" aria-label="Mobile navigation">
+<div class="site-nav-group" data-nav-group>
+  <button type="button" class="site-nav-toggle" data-nav-toggle aria-controls="mobileExperiencesMenu" aria-expanded="false">
+    Experiences <svg class="site-nav-chevron" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="site-nav-panel" id="mobileExperiencesMenu" data-nav-panel hidden>
+    <a href="/experiences/" class="site-nav-item"><span class="site-nav-item-title">All Experiences</span><small>See all private experiences</small></a>
+    <a href="/experiences/saigon-city-tour/" class="site-nav-item"><span class="site-nav-item-title">Saigon City Tour</span><small>Explore Saigon through local eyes</small></a>
+    <a href="/custom-trip/" class="site-nav-item"><span class="site-nav-item-title">Custom Trips</span><small>Private days and multi-day trips shaped around you</small></a>
+    <a href="/experiences/cu-chi-tunnels/" class="site-nav-item"><span class="site-nav-item-title">Cu Chi Tunnels</span><small>History with a local perspective</small></a>
+    <a href="/experiences/cu-chi-war-museum/" class="site-nav-item"><span class="site-nav-item-title">Cu Chi + War Museum</span><small>A full day of war history</small></a>
+    <a href="/experiences/hidden-saigon/" class="site-nav-item"><span class="site-nav-item-title">Hidden Saigon</span><small>Local life, history and food</small></a>
+  </div>
 </div>
-<div class="nav-exp-panel nav-exp-panel-mobile" id="mobileExperiencesMenu" data-exp-panel hidden>
-<a href="/experiences/" class="nav-exp-item"><span class="nav-exp-item-title">All Experiences</span><small>See all private experiences</small></a>
-<a href="/experiences/cu-chi-tunnels/" class="nav-exp-item"><span class="nav-exp-item-title">Cu Chi Tunnels</span><small>History with a local perspective</small></a>
-<a href="/experiences/cu-chi-war-museum/" class="nav-exp-item"><span class="nav-exp-item-title">Cu Chi + War Museum</span><small>A full day of war history</small></a>
-<a href="/experiences/hidden-saigon/" class="nav-exp-item"><span class="nav-exp-item-title">Hidden Saigon</span><small>Local life, history and food</small></a>
+<div class="site-nav-group" data-nav-group>
+  <button type="button" class="site-nav-toggle" data-nav-toggle aria-controls="mobileServicesMenu" aria-expanded="false">
+    Services <svg class="site-nav-chevron" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="site-nav-panel" id="mobileServicesMenu" data-nav-panel hidden>
+    <a href="/transport/" class="site-nav-item"><span class="site-nav-item-title">Transport</span><small>Airport pickup, Fast Track &amp; private transfers</small></a>
+    <a href="/concierge/" class="site-nav-item"><span class="site-nav-item-title">Concierge</span><small>Personal assistance &amp; business visitor support</small></a>
+  </div>
 </div>
-</div>
-<a href="/custom-trip/">Custom Trips</a>
-<a href="/transport/">Transport</a>
 <a href="/stories/">Stories</a>
 <a href="/about/">About</a>
-</div>
+<a class="btn primary site-nav-cta" href="/custom-trip/#trip-builder">Build My Own Day</a>
+<a class="site-nav-chat" data-whatsapp-link href="https://wa.me/84938033395?text=Hi%20OG%20Saigon%2C%20I%27m%20planning%20a%20trip%20to%20Saigon." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+</nav>
 </header>

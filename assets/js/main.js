@@ -139,83 +139,91 @@ document.addEventListener("dragstart", (event) => {
   if (isEditorialPhoto(event.target)) event.preventDefault();
 });
 
-const menuButton = document.querySelector("[data-menu-btn]");
-const mobileMenu = document.querySelector("[data-mobile-menu]");
+const siteHeader = document.querySelector(".site-header");
+const menuButton = siteHeader?.querySelector("[data-menu-btn]");
+const mobileMenu = siteHeader?.querySelector("[data-mobile-menu]");
+const navGroups = siteHeader?.querySelectorAll("[data-nav-group]") ?? [];
 
-// A direct Experiences link and a separate disclosure button, for mouse, touch and keyboard.
-const experienceGroups = document.querySelectorAll("[data-exp-group]");
-function setExperienceGroupOpen(group, open, restoreFocus = false) {
-  const toggle = group.querySelector("[data-exp-toggle]");
-  const panel = group.querySelector("[data-exp-panel]");
+function setNavGroupOpen(group, open, restoreFocus = false) {
+  const toggle = group.querySelector("[data-nav-toggle]");
+  const panel = group.querySelector("[data-nav-panel]");
   if (!toggle || !panel) return;
 
   panel.hidden = !open;
   toggle.setAttribute("aria-expanded", String(open));
-  toggle.setAttribute("aria-label", open ? "Hide Experiences options" : "Show Experiences options");
   if (!open && restoreFocus) toggle.focus();
 }
 
-function closeExperienceMenus(exceptGroup = null) {
-  experienceGroups.forEach((group) => {
-    if (group !== exceptGroup) setExperienceGroupOpen(group, false);
+function closeNavGroups(except = null) {
+  navGroups.forEach((group) => {
+    if (group !== except) setNavGroupOpen(group, false);
   });
 }
 
-experienceGroups.forEach((group) => {
-  const toggle = group.querySelector("[data-exp-toggle]");
-  if (!toggle) return;
-  toggle.addEventListener("click", () => {
-    const next = toggle.getAttribute("aria-expanded") !== "true";
-    closeExperienceMenus(group);
-    setExperienceGroupOpen(group, next);
-  });
-});
-
-document.addEventListener("click", (event) => {
-  experienceGroups.forEach((group) => {
-    if (!group.contains(event.target)) setExperienceGroupOpen(group, false);
-  });
-});
-
-document.addEventListener("keydown", (event) => {
-  if (event.key !== "Escape") return;
-  const openGroup = Array.from(experienceGroups).find(
-    (group) => group.querySelector("[data-exp-toggle]")?.getAttribute("aria-expanded") === "true",
-  );
-  if (openGroup) {
-    setExperienceGroupOpen(openGroup, false, openGroup.contains(document.activeElement));
-    event.stopImmediatePropagation(); // Collapse the submenu before closing the mobile sheet.
-  }
-});
-
 function setMobileMenu(open) {
   if (!menuButton || !mobileMenu) return;
-  if (!open) closeExperienceMenus();
+  if (!open) closeNavGroups();
 
   mobileMenu.classList.toggle("open", open);
   document.body.classList.toggle("menu-open", open);
   menuButton.setAttribute("aria-expanded", String(open));
-  menuButton.setAttribute(
-    "aria-label",
-    open ? "Close navigation menu" : "Open navigation menu",
-  );
+  menuButton.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
   menuButton.textContent = open ? "Close" : "Menu";
 }
 
-if (menuButton && mobileMenu) {
-  menuButton.addEventListener("click", () => {
-    setMobileMenu(!mobileMenu.classList.contains("open"));
+if (siteHeader) {
+  navGroups.forEach((group) => {
+    const toggle = group.querySelector("[data-nav-toggle]");
+    toggle?.addEventListener("click", () => {
+      const next = toggle.getAttribute("aria-expanded") !== "true";
+      closeNavGroups(group);
+      setNavGroupOpen(group, next);
+    });
   });
 
-  mobileMenu.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => setMobileMenu(false));
+  menuButton?.addEventListener("click", () => setMobileMenu(!mobileMenu?.classList.contains("open")));
+
+  siteHeader.addEventListener("click", (event) => {
+    if (event.target.closest("a")) {
+      if (mobileMenu?.classList.contains("open")) setMobileMenu(false);
+      else closeNavGroups();
+    }
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!siteHeader.contains(event.target)) {
+      if (mobileMenu?.classList.contains("open")) setMobileMenu(false);
+      else closeNavGroups();
+    } else if (!event.target.closest("[data-nav-group]")) {
+      closeNavGroups();
+    }
   });
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      const focusInMenu = mobileMenu.contains(document.activeElement);
+    if (event.key !== "Escape") return;
+    const openGroup = Array.from(navGroups).find(
+      (group) => group.querySelector("[data-nav-toggle]")?.getAttribute("aria-expanded") === "true",
+    );
+    if (openGroup) {
+      setNavGroupOpen(openGroup, false, openGroup.contains(document.activeElement));
+      event.preventDefault();
+    } else if (mobileMenu?.classList.contains("open")) {
       setMobileMenu(false);
-      if (focusInMenu) menuButton.focus();
+      menuButton?.focus();
+      event.preventDefault();
+    }
+  });
+
+  window.matchMedia("(max-width: 920px)").addEventListener("change", () => setMobileMenu(false));
+
+  const currentNavPath = window.location.pathname.replace(/\/$/, "") || "/";
+  siteHeader.querySelectorAll(".navlinks a:not(.site-nav-cta), .mobile-menu a:not(.site-nav-cta)").forEach((link) => {
+    const url = new URL(link.href, window.location.href);
+    const linkPath = url.pathname.replace(/\/$/, "") || "/";
+    if (url.origin !== window.location.origin || linkPath === "/") return;
+    if (currentNavPath === linkPath) {
+      link.setAttribute("aria-current", "page");
+      link.closest("[data-nav-group]")?.querySelector("[data-nav-toggle]")?.classList.add("is-section-current");
     }
   });
 }
@@ -223,24 +231,6 @@ if (menuButton && mobileMenu) {
 document.querySelectorAll("[data-year]").forEach((element) => {
   element.textContent = new Date().getFullYear();
 });
-
-// Help visitors stay oriented by marking the current primary navigation item.
-const currentPath = window.location.pathname.replace(/\/$/, "") || "/";
-document
-  .querySelectorAll(".navlinks a:not(.btn), .mobile-menu a:not(.btn)")
-  .forEach((link) => {
-    const linkPath =
-      new URL(link.href, window.location.href).pathname.replace(/\/$/, "") || "/";
-
-    if (linkPath !== "/" && currentPath === linkPath) {
-      link.setAttribute("aria-current", "page");
-    } else if (
-      linkPath === "/experiences" &&
-      currentPath.startsWith("/experiences/")
-    ) {
-      link.classList.add("is-section-current");
-    }
-  });
 
 const customForm = document.querySelector("#customTripForm");
 
@@ -297,10 +287,3 @@ Could you suggest an itinerary and price?`;
     }, 1200);
   });
 }
-
-
-// Keep the mobile sheet from lingering when the viewport changes.
-window.addEventListener("resize", () => {
-  closeExperienceMenus();
-  if (window.innerWidth > 920) setMobileMenu(false);
-});

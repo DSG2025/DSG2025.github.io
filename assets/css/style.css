@@ -2218,166 +2218,138 @@ footer {
   }
 }
 
-/* Experiences-only navigation disclosure V1. Existing page links stay direct. */
-.site-header [data-exp-panel][hidden] { display: none !important; }
+/* Shared header: desktop disclosures and mobile disclosure rows. */
+.site-header [data-nav-panel][hidden] { display: none !important; }
+.site-header .site-nav-group { position: relative; }
 
-.site-header .nav-exp-group {
+.site-header .site-nav-toggle {
   display: flex;
   align-items: center;
-  position: relative;
-  gap: 2px;
-}
-
-.site-header .nav-exp-top {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  min-height: 40px;
+  justify-content: space-between;
+  gap: 7px;
+  min-height: 44px;
   padding: 8px 0;
-  white-space: nowrap;
-}
-
-.site-header .nav-exp-top::after {
-  content: "";
-  position: absolute;
-  bottom: 2px;
-  left: 0;
-  right: 100%;
-  height: 2px;
-  border-radius: 999px;
-  background: var(--rust);
-  transition: right 0.2s ease;
-}
-.site-header .nav-exp-top:hover::after { right: 0; }
-.site-header .nav-exp-top:hover,
-.site-header .nav-exp-top.is-section-current { color: var(--text-accent); }
-
-.site-header .nav-exp-toggle,
-.site-header .mobile-exp-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--ink);
-  background: transparent;
   border: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 800;
+  white-space: nowrap;
   cursor: pointer;
 }
 
-.site-header .nav-exp-toggle {
-  width: 30px;
-  height: 40px;
-  padding: 0;
-  border-radius: 8px;
-}
+.site-header .site-nav-chevron { flex-shrink: 0; transition: transform 0.15s ease; }
+.site-header .site-nav-toggle[aria-expanded="true"] .site-nav-chevron { transform: rotate(180deg); }
 
-.site-header .nav-exp-toggle:hover,
-.site-header .mobile-exp-toggle:hover,
-.site-header [data-exp-toggle][aria-expanded="true"] {
-  color: var(--text-accent);
-  background: rgba(173, 79, 50, 0.07);
-}
+.site-header .site-nav-toggle:hover,
+.site-header .site-nav-toggle[aria-expanded="true"],
+.site-header .site-nav-toggle.is-section-current { color: var(--text-accent); }
 
-.site-header [data-exp-toggle]:focus-visible,
-.site-header .nav-exp-panel a:focus-visible {
+.site-header .site-nav-toggle:focus-visible,
+.site-header .site-nav-panel a:focus-visible {
   outline: 3px solid var(--rust);
   outline-offset: 2px;
 }
 
-.site-header [data-exp-toggle][aria-expanded="true"] .nav-exp-chevron {
-  transform: rotate(180deg);
-}
-.site-header .nav-exp-chevron { transition: transform 0.15s ease; }
-
-.site-header .nav-exp-group > .nav-exp-panel {
-  position: absolute;
-  top: calc(100% + 10px);
-  left: -15px;
-  z-index: 65;
+.site-header .site-nav-panel {
   display: grid;
-  width: 306px;
-  padding: 9px;
+  gap: 2px;
+  padding: 8px;
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 14px;
   background: var(--paper);
-  box-shadow: 0 18px 38px rgba(24, 48, 42, 0.18);
-  font-size: 0.94rem;
 }
 
-.site-header .nav-exp-panel .nav-exp-item {
+.site-header .site-nav-panel .site-nav-item {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
   gap: 2px;
-  min-height: 58px;
+  min-height: 52px;
   padding: 9px 12px;
-  border-radius: 10px;
+  border: 0;
+  border-radius: 9px;
   color: var(--ink);
+  font-size: 0.94rem;
   line-height: 1.35;
   text-decoration: none;
 }
 
-.site-header .nav-exp-panel .nav-exp-item:hover,
-.site-header .nav-exp-panel .nav-exp-item[aria-current="page"] {
+.site-header .site-nav-panel .site-nav-item:hover,
+.site-header .site-nav-panel .site-nav-item[aria-current="page"] {
   background: rgba(173, 79, 50, 0.08);
   color: var(--text-accent);
 }
 
-.site-header .nav-exp-item-title { font-weight: 800; }
-.site-header .nav-exp-item small {
-  display: block;
-  font-size: 0.79rem;
-  font-weight: 500;
-  line-height: 1.35;
-  color: var(--muted);
+.site-header .site-nav-item-title { font-weight: 800; }
+.site-header .site-nav-item small { color: var(--muted); font-size: 0.79rem; font-weight: 500; }
+.site-header .site-nav-cta { white-space: nowrap; }
+.site-header .site-nav-cta[aria-current="page"] { color: var(--cta-text); }
+
+@media (min-width: 921px) {
+  .site-header .navlinks .site-nav-panel {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: -12px;
+    z-index: 65;
+    width: 306px;
+    max-width: calc(100vw - 28px);
+    box-shadow: 0 18px 38px rgba(24, 48, 42, 0.18);
+  }
+  .site-header .navlinks > a:not(.btn) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .site-header .navlinks .site-nav-cta { margin-left: 4px; }
 }
 
 @media (min-width: 921px) and (max-width: 1080px) {
-  .site-header .navlinks { gap: 12px; font-size: 0.9rem; }
+  .site-header .navlinks { gap: 15px; font-size: 0.9rem; }
 }
 
 @media (max-width: 920px) {
-  .site-header .mobile-exp-row {
-    display: flex;
-    align-items: stretch;
-    border-bottom: 1px solid var(--line);
+  .site-header .menu-btn { min-height: 44px; }
+
+  .site-header .mobile-menu {
+    max-height: calc(100dvh - 76px);
+    overscroll-behavior-y: contain;
   }
-  .site-header .mobile-menu .mobile-exp-top {
-    display: flex;
-    flex: 1 1 auto;
-    align-items: center;
+
+  .site-header .mobile-menu .site-nav-toggle {
+    width: 100%;
     min-height: 56px;
     padding: 12px 14px;
-    border: 0;
+    border-bottom: 1px solid var(--line);
     font-size: 1.08rem;
-    font-weight: 800;
+    text-align: left;
   }
-  .site-header .mobile-exp-top.is-section-current { color: var(--text-accent); }
-  .site-header .mobile-exp-toggle {
-    flex: 0 0 52px;
-    min-width: 52px;
-    min-height: 56px;
-    border-radius: 8px;
-  }
-  .site-header .nav-exp-panel-mobile {
-    display: grid;
-    padding: 8px;
-    margin: 6px 0 12px;
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    background: var(--paper);
-  }
-  .site-header .mobile-menu .nav-exp-panel-mobile a:not(.btn) {
-    display: flex;
-    flex-direction: column;
+
+  .site-header .mobile-menu .site-nav-panel { margin: 6px 0 10px; }
+  .site-header .mobile-menu .site-nav-panel a.site-nav-item {
     align-items: flex-start;
+    text-align: left;
     min-height: 52px;
-    padding: 10px 12px;
+    padding: 9px 12px;
     border: 0;
-    border-radius: 9px;
-    font-size: 0.96rem;
+    font-size: 0.94rem;
+  }
+
+  .site-header .mobile-menu a.site-nav-chat {
+    justify-content: center;
+    min-height: 44px;
+    margin-top: 5px;
+    border-bottom: 0;
+    color: var(--forest);
+    font-size: 0.94rem;
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
 }
+
 @media (prefers-reduced-motion: reduce) {
-  .site-header .nav-exp-chevron { transition: none; }
+  .site-header .site-nav-chevron { transition: none; }
 }
 
 /* District 4 V2.1 shared semantic components */
@@ -2520,4 +2492,85 @@ nav.og-breadcrumbs a:hover,
 nav.og-breadcrumbs a:focus-visible {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/* Homepage Good to know: shared product FAQ treatment. */
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-wrap {
+  width: min(900px, calc(100% - 36px));
+}
+
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-list {
+  border-top: 1px solid var(--line);
+}
+
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item summary {
+  position: relative;
+  cursor: pointer;
+  list-style: none;
+  padding: 24px 48px 24px 0;
+  font-size: 1.08rem;
+  font-weight: 850;
+}
+
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 4px;
+  top: 18px;
+  color: var(--rust);
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item[open] summary::after {
+  content: "−";
+}
+
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-answer {
+  max-width: 760px;
+  padding: 0 48px 22px 0;
+  color: var(--muted);
+}
+
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-answer p {
+  margin: 0;
+}
+
+/* Match the Homepage section rhythm and heading grid, without loading home-only CSS. */
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section {
+  padding: 108px 0;
+}
+body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.7fr);
+  gap: 48px;
+  align-items: end;
+  margin-bottom: 48px;
+}
+@media (max-width: 920px) {
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section { padding: 82px 0; }
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .section-head { grid-template-columns: 1fr; gap: 14px; }
+}
+@media (max-width: 650px) {
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section { padding: 68px 0; }
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-wrap {
+    width: min(900px, calc(100% - 32px));
+  }
+
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-item summary {
+    padding: 21px 42px 21px 0;
+    font-size: 1rem;
+  }
+
+  body:is(.custom-trip-page, .concierge-v2, .saigon-city-page) .faq-section .faq-answer {
+    padding-right: 20px;
+  }
 }
