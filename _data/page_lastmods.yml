@@ -1,0 +1,28 @@
+# Canonical non-Story paths in sitemap order. Keep ISO dates quoted.
+# Update a date only for a verified, significant page-specific change.
+# Stories articles keep their own modified/date fields instead.
+- path: /
+  lastmod: "2026-12-03"
+- path: /experiences/
+  lastmod: "2026-12-03"
+- path: /experiences/saigon-city-tour/
+  lastmod: "2026-12-03"
+- path: /experiences/cu-chi-tunnels/
+  lastmod: "2026-12-03"
+- path: /experiences/cu-chi-war-museum/
+  lastmod: "2026-12-03"
+- path: /experiences/hidden-saigon/
+  lastmod: "2026-11-27"
+- path: /custom-trip/
+  lastmod: "2026-12-03"
+- path: /transport/
+  lastmod: "2026-11-27"
+- path: /concierge/
+  lastmod: "2026-11-28"
+- path: /about/
+  lastmod: "2026-12-03"
+- path: /meet-duy/
+  lastmod: "2026-12-03"
+- path: /stories/
+  # 1652626f (2026-11-20 Asia/Ho_Chi_Minh) changed three displayed card titles and excerpts.
+  lastmod: "2026-11-20"

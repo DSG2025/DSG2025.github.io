@@ -13,7 +13,8 @@ const config=yaml.load(await fs.readFile('_config.yml','utf8'));
 process.env.TZ = config.timezone || 'UTC';
 const stories=[];
 for(const name of await fs.readdir('_stories')){if(!name.endsWith('.md'))continue;const f=front(await fs.readFile('_stories/'+name,'utf8'));if(f.data.published!==true)continue;stories.push({...config.defaults[0].values,...f.data,url:'/stories/'+name.slice(0,-3)+'/',body:f.body});}
-const site={...config,stories,time:new Date()};
+const entities=JSON.parse(await fs.readFile('_data/entity.json','utf8'));
+const site={...config,stories,time:new Date(),data:{entity:entities}};
 await fs.rm(out,{recursive:true,force:true});await fs.mkdir(out,{recursive:true});
 async function write(rel,s){const dest=path.join(out,rel);await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,s);}
 function noindex(s) {

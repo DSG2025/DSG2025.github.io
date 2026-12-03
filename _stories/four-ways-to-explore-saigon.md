@@ -1,6 +1,8 @@
 ---
 layout: story
 published: true
+story_author: founder
+story_credit_inline: true
 homepage: false
 title: "One Saigon. Four Ways to Explore It."
 seo_title: "Saigon Itinerary Ideas: Four Real Private Journeys | OG Saigon"
@@ -34,7 +36,7 @@ side_primary_label: "Build My Own Day"
 side_primary_url: /custom-trip/
 ---
 
-<p class="muted"><small>Field notes from <a class="text-link" href="/meet-duy/">OG Saigon's local founder</a>, whose family has roots in District 4. These are real guest journeys, not fixed tour packages.</small></p>
+<p class="muted"><small>Field notes from <a class="text-link" href="/meet-duy/" rel="author">OG Saigon's local founder</a>, whose family has roots in District 4. These are real guest journeys, not fixed tour packages. Professional tourism experience since 2017.</small></p>
 
 Four groups of visitors. Four quite different ideas of what a good day should feel like.
 

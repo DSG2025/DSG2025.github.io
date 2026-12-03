@@ -40,62 +40,12 @@ description: "Plan private custom tours in Ho Chi Minh City with a local guide, 
     <link rel="stylesheet" href="/assets/css/custom-trip.css">
 
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "Service",
-            "@id": "https://ogsaigon.com/custom-trip/#service",
-            "name": "OG Saigon Private Custom Trips and Local Experience Planning",
-            "url": "https://ogsaigon.com/custom-trip/",
-            "provider": { "@id": "https://ogsaigon.com/#organization" },
-            "areaServed": [
-              "Saigon, Vietnam",
-              "Cu Chi, Vietnam",
-              "Tay Ninh, Vietnam",
-              "Vung Tau, Vietnam",
-              "Mekong Delta, Vietnam"
-            ],
-            "serviceType": "Private custom tours, local guiding and personalized Saigon itinerary planning"
-          },
-          {
-            "@type": "Organization",
-            "@id": "https://ogsaigon.com/#organization",
-            "name":"OG Saigon",
-            "alternateName":"OG Saigon Experience & Transport",
-            "url": "https://ogsaigon.com/",
-            "telephone": "+84938033395",
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://ogsaigon.com/favicon-512x512.png"
-            },
-            "sameAs":[
-              "https://www.tripadvisor.com/Attraction_Review-g293925-d34420172-Reviews-OG_Saigon_Experience_Transport-Ho_Chi_Minh_City.html",
-              "https://www.getyourguide.com/og-saigon-experience--transport-s695288/",
-              "https://www.airbnb.com/experiences/7046435",
-              "https://www.trustpilot.com/review/ogsaigon.com"
-            ]
-          },
-          {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://ogsaigon.com/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Custom Trips",
-                "item": "https://ogsaigon.com/custom-trip/"
-              }
-            ]
-          }
-        ]
-      }
-    </script>
+{"@context":"https://schema.org","@graph":[
+{"@type":"Service","@id":"https://ogsaigon.com/custom-trip/#service","name":"OG Saigon Private Custom Trips and Local Experience Planning","url":"https://ogsaigon.com/custom-trip/","provider":{"@id":"https://ogsaigon.com/#organization"},"areaServed":["Saigon, Vietnam","Cu Chi, Vietnam","Tay Ninh, Vietnam","Vung Tau, Vietnam","Mekong Delta, Vietnam"],"serviceType":"Private custom tours, local guiding and personalized Saigon itinerary planning"},
+{% include entity-organization.html %},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ogsaigon.com/"},{"@type":"ListItem","position":2,"name":"Custom Trips","item":"https://ogsaigon.com/custom-trip/"}]}
+]}
+</script>
   </head>
 
   <body class="custom-trip-page">

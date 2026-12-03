@@ -1,0 +1,12 @@
+{%- assign org = site.data.entity.organization -%}
+{%- assign founder_id = site.data.entity.founder["@id"] -%}
+{%- if include.full -%}
+{
+  {%- for pair in org -%}
+    {{ pair[0] | jsonify }}:{{ pair[1] | jsonify }},
+  {%- endfor -%}
+  "founder":{"@id":{{ founder_id | jsonify }}}
+}
+{%- else -%}
+{"@type":{{ org["@type"] | jsonify }},"@id":{{ org["@id"] | jsonify }},"name":{{ org.name | jsonify }},"url":{{ org.url | jsonify }},"logo":{{ org.logo | jsonify }}}
+{%- endif -%}

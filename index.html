@@ -31,48 +31,11 @@ layout: null
 <link href="/assets/css/stories.css" rel="stylesheet"/>
 <link href="/assets/css/home-v2.css" rel="stylesheet"/>
 <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "Organization",
-            "@id": "https://ogsaigon.com/#organization",
-            "name":"OG Saigon",
-            "alternateName":["OG Saigon Experience & Transport","OG Saigon Experiences, Transport & Concierge"],
-            "url": "https://ogsaigon.com/",
-            "logo": "https://ogsaigon.com/favicon-512x512.png",
-            "description": "Independent, founder-led local travel business rooted in five generations of Saigonese life in District 4, offering private local experiences, personalized trips, airport assistance, private transportation and local concierge support in Ho Chi Minh City, Vietnam.",
-            "telephone": "+84938033395",
-            "areaServed": {
-              "@type": "City",
-              "name": "Ho Chi Minh City"
-            },
-            "founder": {
-              "@type": "Person",
-              "name": "Duy Nguyen",
-              "jobTitle": "Licensed international tour guide",
-              "description": "OG Saigon founder with professional tourism experience since 2017."
-            },
-            "sameAs":[
-              "https://www.tripadvisor.com/Attraction_Review-g293925-d34420172-Reviews-OG_Saigon_Experience_Transport-Ho_Chi_Minh_City.html",
-              "https://www.getyourguide.com/og-saigon-experience--transport-s695288/",
-              "https://www.airbnb.com/experiences/7046435",
-              "https://www.instagram.com/ogsaigon.co/",
-              "https://maps.app.goo.gl/WbifDsGKfHmSeFuR7",
-              "https://www.trustpilot.com/review/ogsaigon.com"
-            ]
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://ogsaigon.com/#website",
-            "url": "https://ogsaigon.com/",
-            "name": "OG Saigon",
-            "publisher": { "@id": "https://ogsaigon.com/#organization" },
-            "inLanguage": "en"
-          }
-        ]
-      }
-    </script>
+{"@context":"https://schema.org","@graph":[
+{% include entity-organization.html full=true %},
+{"@type":"WebSite","@id":"https://ogsaigon.com/#website","url":"https://ogsaigon.com/","name":"OG Saigon","publisher":{"@id":"https://ogsaigon.com/#organization"},"inLanguage":"en"}
+]}
+</script>
 </head>
 <body class="home-v2 og-v2-stage1">
 <a class="skip-link" href="#main-content">Skip to main content</a>

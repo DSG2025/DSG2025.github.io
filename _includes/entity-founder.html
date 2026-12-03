@@ -1,0 +1,7 @@
+{%- assign founder = site.data.entity.founder -%}
+{
+  {%- for pair in founder -%}
+    {{ pair[0] | jsonify }}:{{ pair[1] | jsonify }},
+  {%- endfor -%}
+  "worksFor":{"@id":{{ site.data.entity.organization["@id"] | jsonify }}}
+}

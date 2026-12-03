@@ -1,6 +1,8 @@
 ---
 layout: story
 published: true
+story_author: founder
+story_credit_inline: true
 homepage: false
 title: "District 4, Saigon: The Neighborhood Behind the Stories"
 seo_title: "District 4 Saigon: History, Culture & Local Life | OG Saigon"
@@ -41,7 +43,7 @@ side_secondary_url: /custom-trip/
   <p><strong>District 4 at a glance:</strong> District 4, known locally as Quận Tư, is a historic riverside area of Saigon, or Ho Chi Minh City. Bordered by the Saigon River, Bến Nghé Creek and Tẻ Canal, it grew around waterways, the port, working families, markets and residential alleys. Today it is known for Xóm Chiếu Market, local food, residential alleys and a changing waterfront. Although the district-level administrative unit ended in 2025, Quận 4 remains a familiar name for the area.</p>
 </div>
 
-<p class="muted"><small>Researched and written by <a href="/meet-duy/">OG Saigon's local founder</a>, a fifth-generation Saigonese with roots in District 4. Published <time datetime="2026-11-09">November 9, 2026</time>. Historical sources are linked throughout this story.</small></p>
+<p class="muted"><small>Researched and written by <a href="/meet-duy/" rel="author">OG Saigon's local founder</a>, a fifth-generation Saigonese with roots in District 4. Published <time datetime="2026-11-09">November 9, 2026</time>. Historical sources are linked throughout this story. Professional tourism experience since 2017.</small></p>
 
 There is a short distance between central Saigon and old District 4. Cross a bridge over Bến Nghé Creek and you are already there.
 
