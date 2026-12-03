@@ -1,0 +1,77 @@
+{%- comment -%}
+  Shared by the Article, Open Graph and sitemap. Compare real instants; date-only
+  editorial fields mean midnight in the configured site timezone. Render all
+  outputs in that timezone, including ties. Never substitute build time.
+{%- endcomment -%}
+{%- assign publication_day = include.story.date | date: '%Y-%m-%d' -%}
+{%- assign local_midnight = publication_day | append: 'T00:00:00' -%}
+{%- assign local_zone = local_midnight | date: '%:z' -%}
+{%- assign winner = local_midnight | append: local_zone -%}
+{%- assign published_text = include.story.date | append: '' -%}
+{%- if published_text.size > 10 -%}
+  {%- assign winner = include.story.date | date: '%Y-%m-%dT%H:%M:%S%:z' -%}
+{%- endif -%}
+{%- assign latest = winner | date: '%s' | plus: 0 -%}
+{%- assign fields = 'attribution_updated,modified,og_modified_time' | split: ',' -%}
+{%- for field in fields -%}
+  {%- assign raw = include.story[field] | append: '' | strip -%}
+  {%- assign day = raw | slice: 0, 10 -%}
+  {%- assign noon = day | append: 'T12:00:00' -%}
+  {%- assign checked_day = noon | date: '%Y-%m-%d' -%}
+  {%- if day.size != 10 or checked_day != day -%}
+    {%- continue -%}
+  {%- endif -%}
+  {%- assign midnight = day | append: 'T00:00:00' -%}
+  {%- if raw == day -%}
+    {%- assign zone = midnight | date: '%:z' -%}
+    {%- assign timestamp = midnight | append: zone -%}
+  {%- else -%}
+    {%- assign sep = raw | slice: 10, 1 -%}
+    {%- assign clock = raw | slice: 11, 8 -%}
+    {%- assign tail = raw | slice: 19, raw.size | strip -%}
+    {%- assign sign = tail | slice: 0, 1 -%}
+    {%- assign offset = tail | remove: ':' | slice: 1, 4 -%}
+    {%- assign canonical_offset = sign | append: offset -%}
+    {%- assign colon_offset = canonical_offset | slice: 0, 3 | append: ':' -%}
+    {%- assign minutes = offset | slice: 2, 2 -%}
+    {%- assign colon_offset = colon_offset | append: minutes -%}
+    {%- if sep != 'T' and sep != ' ' -%}
+      {%- continue -%}
+    {%- endif -%}
+    {%- if tail == 'Z' -%}
+      {%- assign zone = '+00:00' -%}
+    {%- elsif sign == '+' or sign == '-' -%}
+      {%- assign offset_number = offset | plus: 0 -%}
+      {%- assign offset_check = '0000' | append: offset_number | slice: -4, 4 -%}
+      {%- assign offset_hours = offset | slice: 0, 2 | plus: 0 -%}
+      {%- assign offset_minutes = minutes | plus: 0 -%}
+      {%- if offset_check != offset or offset_hours > 23 or offset_minutes > 59 -%}
+        {%- continue -%}
+      {%- endif -%}
+      {%- if tail != canonical_offset and tail != colon_offset -%}
+        {%- continue -%}
+      {%- endif -%}
+      {%- assign zone = colon_offset -%}
+    {%- else -%}
+      {%- continue -%}
+    {%- endif -%}
+    {%- assign timestamp = day | append: 'T' | append: clock | append: zone -%}
+    {%- assign roundtrip = timestamp | date: '%s' -%}
+    {%- assign clock_digits = clock | remove: ':' -%}
+    {%- assign clock_number = clock_digits | plus: 0 -%}
+    {%- assign clock_check = '000000' | append: clock_number | slice: -6, 6 -%}
+    {%- assign hour = clock | slice: 0, 2 | plus: 0 -%}
+    {%- assign minute = clock | slice: 3, 2 | plus: 0 -%}
+    {%- assign second = clock | slice: 6, 2 | plus: 0 -%}
+    {%- assign clock_sep_1 = clock | slice: 2, 1 -%}
+    {%- assign clock_sep_2 = clock | slice: 5, 1 -%}
+    {%- if clock_check != clock_digits or clock_sep_1 != ':' or clock_sep_2 != ':' or hour > 23 or minute > 59 or second > 59 or roundtrip == timestamp -%}
+      {%- continue -%}
+    {%- endif -%}
+  {%- endif -%}
+  {%- assign instant = timestamp | date: '%s' | plus: 0 -%}
+  {%- if instant > latest -%}
+    {%- assign latest = instant -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- latest | date: '%Y-%m-%dT%H:%M:%S%:z' -}}
