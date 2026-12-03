@@ -16,6 +16,7 @@
 </div>
 <div>
 <h2>Experiences</h2>
+<p><a href="/experiences/saigon-city-tour/">Saigon Through Local Eyes</a></p>
 <p><a href="/experiences/cu-chi-tunnels/">Cu Chi Tunnels</a></p>
 <p><a href="/experiences/hidden-saigon/">Hidden Saigon</a></p>
 <p><a href="/experiences/cu-chi-war-museum/">War History Day</a></p>
@@ -48,7 +49,7 @@
 </div>
 <div class="wrap footer-bottom">© <span data-year=""></span> OG Saigon. All rights reserved.</div>
 </footer>
-<a aria-label="Message OG Saigon on WhatsApp" class="btn primary wa-float" data-whatsapp-link="" href="https://wa.me/84938033395?text=Hi%20OG%20Saigon%2C%20I%27m%20planning%20a%20trip%20to%20Saigon." rel="noopener" target="_blank">WhatsApp</a>
+<a aria-label="Message OG Saigon on WhatsApp" class="btn primary wa-float" data-whatsapp-link="" href="{{ page.city_whatsapp | default: 'https://wa.me/84938033395?text=Hi%20OG%20Saigon%2C%20I%27m%20planning%20a%20trip%20to%20Saigon.' | escape }}" rel="noopener" target="_blank">WhatsApp</a>
 {% else %}
 <footer class="site-footer">
 <div class="wrap footer-grid">
@@ -60,6 +61,7 @@
 <div>
 <h2>Explore</h2>
 <p><a href="/experiences/">Experiences</a></p>
+<p><a href="/experiences/saigon-city-tour/">Saigon Through Local Eyes</a></p>
 <p><a href="/custom-trip/">Custom Trips</a></p>
 <p><a href="/transport/">Transport</a></p>
 <p><a href="/concierge/">Concierge</a></p>
@@ -85,5 +87,5 @@
 </div>
 <div class="wrap footer-bottom">© <span data-year=""></span> OG Saigon. All rights reserved.</div>
 </footer>
-<a aria-label="Message OG Saigon on WhatsApp" class="btn primary wa-float" data-whatsapp-link="" href="https://wa.me/84938033395?text=Hi%20OG%20Saigon%2C%20I%27m%20planning%20a%20trip%20to%20Saigon." rel="noopener" target="_blank">WhatsApp</a>
+<a aria-label="Message OG Saigon on WhatsApp" class="btn primary wa-float" data-whatsapp-link="" href="{{ page.city_whatsapp | default: 'https://wa.me/84938033395?text=Hi%20OG%20Saigon%2C%20I%27m%20planning%20a%20trip%20to%20Saigon.' | escape }}" rel="noopener" target="_blank">WhatsApp</a>
 {% endif %}

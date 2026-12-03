@@ -1,11 +1,11 @@
-/* Saigon City Explore uses the same brand system and disclosure patterns as the product pages. */
+/* Saigon Through Local Eyes uses the same brand system and disclosure patterns as the product pages. */
 .saigon-city-page main {background:var(--cream)}
 .saigon-city-page main figure {margin:0;min-width:0}
 .saigon-city-page .city-hero {padding:32px 0 clamp(42px,6vw,80px);border-bottom:1px solid var(--line)}
 .saigon-city-page .city-hero-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.83fr);gap:clamp(28px,6vw,92px);align-items:center}
 .saigon-city-page .city-hero .og-breadcrumbs {margin-bottom:22px}
-.saigon-city-page .city-hero h1 {font-size:clamp(3.1rem,6.6vw,6.2rem);line-height:1.02;margin:0 0 22px;color:var(--forest);text-wrap:balance}
-.saigon-city-page .city-hero h1 span {color:var(--text-accent)}
+.saigon-city-page .city-hero h1 {font-size:clamp(2.4rem,5.2vw,4.75rem);line-height:1.05;margin:0 0 22px;color:var(--forest);text-wrap:balance}
+.saigon-city-page .city-hero h1 span {display:block;color:var(--text-accent)}
 .saigon-city-page .city-hero-copy>p:not(.eyebrow) {max-width:58ch;margin:0 0 14px}
 .saigon-city-page .city-actions {display:flex;flex-wrap:wrap;align-items:center;gap:12px 21px;margin-top:22px}
 .saigon-city-page .city-actions .text-link {display:inline-flex;align-items:center;gap:7px;min-height:44px}
@@ -13,12 +13,15 @@
 .saigon-city-page .city-hero-photo img {width:100%;height:auto;border-radius:var(--radius);display:block;box-shadow:var(--shadow)}
 .saigon-city-page figcaption {font-size:var(--type-caption);color:var(--muted);margin-top:8px;line-height:1.5}
 .saigon-city-page .city-facts {background:var(--forest);color:var(--paper)}
-.saigon-city-page .city-facts-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-block:0;padding-block:20px;gap:18px}
+.saigon-city-page .city-facts-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-block:0;padding-block:15px 24px;gap:18px}
 .saigon-city-page .city-facts-grid div+div {border-left:1px solid rgba(255,255,255,.25);padding-left:18px}
 .saigon-city-page .city-facts dt {font-size:.91rem;font-weight:800;margin-bottom:3px;color:var(--text-accent-on-dark)}
 .saigon-city-page .city-facts dd {margin:0;line-height:1.45}
+.saigon-city-page .city-facts-title {font-size:clamp(1.4rem,2.8vw,1.8rem);color:var(--paper);margin:0;padding-top:23px}
+.saigon-city-page .city-hero-note {font-size:var(--type-caption);color:var(--muted)}
+.saigon-city-page #city-trust .trust-platforms a {min-width:44px;min-height:44px}
 .saigon-city-page .city-section {padding:clamp(52px,7.4vw,100px) 0}
-.saigon-city-page #sample-itinerary,.saigon-city-page #plan-city-day {scroll-margin-top:105px}
+.saigon-city-page :is(#sample-itinerary,#city-reviews,#plan-city-day) {scroll-margin-top:105px}
 .saigon-city-page .city-section-head {display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:24px 52px;align-items:end}
 .saigon-city-page :is(.city-section-head,.city-guide,.city-story-grid) h2 {margin-bottom:14px}
 .saigon-city-page .city-section-head h2 {margin-bottom:0}
@@ -31,6 +34,16 @@
 .saigon-city-page .city-route-note {border-left:3px solid var(--tile-orange);padding:14px 18px;background:var(--cream);border-radius:0 12px 12px 0}
 .saigon-city-page .city-route-note strong {display:block;color:var(--forest);margin-bottom:3px}
 .saigon-city-page .city-route-photo img {display:block;width:100%;height:auto;max-height:275px;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.saigon-city-page .city-route-photo--portrait img {object-position:center 19%}
+.saigon-city-page .city-options-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,32px)}
+.saigon-city-page .city-option {background:var(--paper);padding:clamp(20px,3.5vw,42px);border:1px solid var(--line);border-radius:var(--radius);min-width:0}
+.saigon-city-page .city-option h2 {font-size:clamp(1.7rem,3.5vw,2.7rem);color:var(--forest);margin-bottom:14px}
+.saigon-city-page .city-inclusion-list {padding-inline-start:1.2em;margin:0}
+.saigon-city-page .city-inclusion-list li+li {margin-top:7px}
+.saigon-city-page .city-option .text-link {display:inline-flex;align-items:center;min-height:44px}
+.saigon-city-page .city-proof .reviews-proof {margin-top:0}
+.saigon-city-page .city-proof h2 {color:var(--forest);margin-bottom:12px}
+.saigon-city-page .city-proof p:not(.eyebrow) {max-width:62ch;color:var(--muted)}
 .saigon-city-page .city-story-grid,.saigon-city-page .city-guide-grid {display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(22px,5vw,68px);align-items:center}
 .saigon-city-page .city-story-photo img {width:100%;height:auto;border-radius:var(--radius);display:block}
 .saigon-city-page .city-story-grid p,.saigon-city-page .city-guide p {margin:0 0 13px}
@@ -39,7 +52,7 @@
 .saigon-city-page .city-guide-check {padding:clamp(18px,3vw,32px);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius)}
 .saigon-city-page .city-review-links {display:flex;flex-wrap:wrap;gap:10px 20px}
 .saigon-city-page .city-review-links a {display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
-.saigon-city-page .city-book {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px 38px}
+.saigon-city-page .city-book {background-color:var(--forest);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px 38px}
 .saigon-city-page .city-book h2 {color:var(--paper)}
 .saigon-city-page .city-book p {margin-bottom:0}
 .saigon-city-page .city-book .eyebrow {margin-bottom:9px}
@@ -58,10 +71,10 @@
 @media (max-width:650px) {
   .saigon-city-page .city-hero {padding-top:23px}
   .saigon-city-page .city-hero-grid {gap:20px}
-  .saigon-city-page .city-hero h1 {margin-bottom:16px}
+  .saigon-city-page .city-hero h1 {font-size:clamp(2.18rem,10vw,3.2rem);margin-bottom:16px}
   .saigon-city-page .city-hero .og-breadcrumbs {margin-bottom:17px}
   .saigon-city-page .city-hero-photo {width:min(100%,290px);justify-self:center}
-  .saigon-city-page .city-stop,.saigon-city-page .city-story-grid,.saigon-city-page .city-guide-grid,.saigon-city-page .city-book,.experiences-list .city-index-feature {grid-template-columns:minmax(0,1fr)}
+  .saigon-city-page .city-stop,.saigon-city-page .city-story-grid,.saigon-city-page .city-guide-grid,.saigon-city-page .city-book,.saigon-city-page .city-options-grid,.experiences-list .city-index-feature {grid-template-columns:minmax(0,1fr)}
   .saigon-city-page .city-story-grid figure {grid-row:2}
   .saigon-city-page .city-stop img {max-height:230px}
   .saigon-city-page .city-book .btn {justify-self:start}

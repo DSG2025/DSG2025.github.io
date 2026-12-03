@@ -103,18 +103,18 @@ body.home-v2 .hero-picture img {
 }
 
 /* Trust strip */
-body:is(.home-v2,.concierge-v2) .trust-strip {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-strip {
   background: var(--forest);
   color: #fff;
   border: 0;
 }
 
-body:is(.home-v2,.concierge-v2) .trust-grid {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-body:is(.home-v2,.concierge-v2) .trust-item {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -123,36 +123,36 @@ body:is(.home-v2,.concierge-v2) .trust-item {
   border-right: 1px solid rgba(255, 255, 255, 0.13);
 }
 
-body:is(.home-v2,.concierge-v2) .trust-item:last-child {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:last-child {
   border-right: 0;
 }
 
-body:is(.home-v2,.concierge-v2) .trust-item strong {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item strong {
   color: #fff;
   font-size: 0.97rem;
   line-height: 1.3;
 }
 
-body:is(.home-v2,.concierge-v2) .trust-item span {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item span {
   margin-top: 5px;
   color: #cbd9d3;
   font-size: var(--type-label);
   line-height: 1.4;
 }
 
-body:is(.home-v2,.concierge-v2) a.trust-item:hover {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) a.trust-item:hover {
   background: rgba(255, 255, 255, 0.06);
 }
 
 /* Compact, independently clickable review platform logos */
-body:is(.home-v2,.concierge-v2) .trust-review-heading { color: #fff; text-decoration: none; width: fit-content; }
-body:is(.home-v2,.concierge-v2) .trust-review-heading:hover { text-decoration: underline; text-underline-offset: 3px; }
-body:is(.home-v2,.concierge-v2) .trust-platforms { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
-body:is(.home-v2,.concierge-v2) .trust-platforms a { display: inline-flex; align-items: center; justify-content: center; width: 39px; height: 35px; border: 1px solid rgba(255,255,255,.22); border-radius: 8px; background: rgba(255,255,255,.08); transition: background .18s ease; }
-body:is(.home-v2,.concierge-v2) .trust-platforms a:hover { background: rgba(255,255,255,.2); }
-body:is(.home-v2,.concierge-v2) .trust-platforms a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
-body:is(.home-v2,.concierge-v2) .trust-platforms img { display: block; width: 24px; height: 24px; object-fit: contain; }
-@media (prefers-reduced-motion: reduce) { body:is(.home-v2,.concierge-v2) .trust-platforms a { transition: none; } }
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-review-heading { color: #fff; text-decoration: none; width: fit-content; }
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-review-heading:hover { text-decoration: underline; text-underline-offset: 3px; }
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-platforms { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-platforms a { display: inline-flex; align-items: center; justify-content: center; width: 39px; height: 35px; border: 1px solid rgba(255,255,255,.22); border-radius: 8px; background: rgba(255,255,255,.08); transition: background .18s ease; }
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-platforms a:hover { background: rgba(255,255,255,.2); }
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-platforms a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-platforms img { display: block; width: 24px; height: 24px; object-fit: contain; }
+@media (prefers-reduced-motion: reduce) { body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-platforms a { transition: none; } }
 
 /* Intent chooser */
 body.home-v2 .intent-section {
@@ -526,15 +526,15 @@ body.home-v2 .story-card:hover .story-card-media img {
     max-width: 760px;
   }
 
-  body:is(.home-v2,.concierge-v2) .trust-grid {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  body:is(.home-v2,.concierge-v2) .trust-item:nth-child(2) {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:nth-child(2) {
     border-right: 0;
   }
 
-  body:is(.home-v2,.concierge-v2) .trust-item:nth-child(-n + 2) {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:nth-child(-n + 2) {
     border-bottom: 1px solid rgba(255, 255, 255, 0.13);
   }
 
@@ -597,7 +597,7 @@ body.home-v2 .story-card:hover .story-card-media img {
     object-position: 52% 54%;
   }
 
-body:is(.home-v2,.concierge-v2) .trust-grid,
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-grid,
 body.home-v2 .intent-grid,
 body.home-v2 .featured-cards,
 body.home-v2 .testimonial-grid,
@@ -606,16 +606,16 @@ body.home-v2 .footer-grid-v2 {
     grid-template-columns: 1fr;
   }
 
-  body:is(.home-v2,.concierge-v2) .trust-item,
-  body:is(.home-v2,.concierge-v2) .trust-item:nth-child(2),
-  body:is(.home-v2,.concierge-v2) .trust-item:nth-child(-n + 2) {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item,
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:nth-child(2),
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:nth-child(-n + 2) {
     min-height: 0;
     padding: 17px 0;
     border-right: 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.13);
   }
 
-  body:is(.home-v2,.concierge-v2) .trust-item:last-child {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:last-child {
     border-bottom: 0;
   }
 
@@ -715,14 +715,14 @@ body.home-v2 .hero-v2 .hero-intro h1 {
   line-height: 0.97;
 }
 
-body:is(.home-v2,.concierge-v2) .review-platform-row {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .review-platform-row {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   margin-top: 22px;
 }
 
-body:is(.home-v2,.concierge-v2) .review-platform-proof {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .review-platform-proof {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -732,7 +732,7 @@ body:is(.home-v2,.concierge-v2) .review-platform-proof {
   border-bottom: 1px solid var(--line);
 }
 
-body:is(.home-v2,.concierge-v2) .review-platform-proof strong {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .review-platform-proof strong {
   color: var(--forest);
   font-size: inherit;
   vertical-align: baseline;
@@ -747,7 +747,7 @@ body.home-v2 .review-platform-summary {
   text-transform: none;
 }
 
-body:is(.home-v2,.concierge-v2) .review-platform-proof [data-review-rating]:not(:empty)::before {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .review-platform-proof [data-review-rating]:not(:empty)::before {
   content: " · ";
 }
 
@@ -780,7 +780,7 @@ body.home-v2 .story-cards {
     line-height: 1.62;
   }
 
-  body:is(.home-v2,.concierge-v2) .review-platform-row {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .review-platform-row {
     grid-template-columns: 1fr;
     gap: 8px;
   }
@@ -806,8 +806,8 @@ body.home-v2 .hero-body { grid-area: body; align-self: start; min-width: 0; }
 body.home-v2 .hero-intro h1 { margin-bottom: 0; }
 body.home-v2 .hero-lead { margin-top: 0; }
 body.home-v2 .hero-actions { margin-bottom: 0; }
-body:is(.home-v2,.concierge-v2) .trust-grid { gap: 0; }
-body:is(.home-v2,.concierge-v2) .trust-review [data-review-rating] { color: inherit; font-size: inherit; }
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-grid { gap: 0; }
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-review [data-review-rating] { color: inherit; font-size: inherit; }
 body.home-v2 .intent-card { align-items: center; }
 body.home-v2 .intent-arrow { color: var(--rust); font-size: 1.5rem; }
 body.home-v2 .experience-card { min-width: 0; background: transparent; border: 0; box-shadow: none; }
@@ -838,19 +838,19 @@ body.home-v2 .booking-steps li { padding-top: 16px; border-top: 1px solid rgba(2
 body.home-v2 .booking-steps span { margin-right: 8px; color: #efb18e; font-weight: 800; }
 @media (max-width: 920px) {
   body.home-v2 .hero-v2 .hero-grid { grid-template-areas: "intro" "media" "body"; gap: 24px; }
-  body:is(.home-v2,.concierge-v2) .trust-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  body:is(.home-v2,.concierge-v2) .trust-item:nth-child(2) { border-right: 1px solid rgba(255,255,255,.13); }
-  body:is(.home-v2,.concierge-v2) .trust-item:nth-child(-n + 2) { border-bottom: 0; }
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:nth-child(2) { border-right: 1px solid rgba(255,255,255,.13); }
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:nth-child(-n + 2) { border-bottom: 0; }
   body.home-v2 .final-cta { grid-template-areas: "copy" "steps" "actions"; }
 }
 @media (max-width: 650px) {
   body.home-v2 .hero-picture { aspect-ratio: 3 / 2; }
   body.home-v2 .hero-v2 { padding: 28px 0 38px; }
-  body:is(.home-v2,.concierge-v2) .trust-grid { grid-template-columns: 1fr; }
-  body:is(.home-v2,.concierge-v2) .trust-item,
-  body:is(.home-v2,.concierge-v2) .trust-item:nth-child(2),
-  body:is(.home-v2,.concierge-v2) .trust-item:nth-child(-n + 2) { padding: 14px 0; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.13); }
-  body:is(.home-v2,.concierge-v2) .trust-item:last-child { border-bottom: 0; }
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-grid { grid-template-columns: 1fr; }
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item,
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:nth-child(2),
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:nth-child(-n + 2) { padding: 14px 0; border-right: 0; border-bottom: 1px solid rgba(255,255,255,.13); }
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-item:last-child { border-bottom: 0; }
   body.home-v2 .intent-grid { gap: 0; border-top: 1px solid var(--line); }
   body.home-v2 .founder-grid-v2 { gap: 30px; }
   body.home-v2 .custom-trip-action { align-items: stretch; }
@@ -877,30 +877,30 @@ body.home-v2 .testimonial-source {
 }
 
 body.home-v2 .testimonial-source img,
-body:is(.home-v2,.concierge-v2) .review-platform-proof img {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .review-platform-proof img {
   display: block;
   flex: none;
   object-fit: contain;
 }
 
-body:is(.home-v2,.concierge-v2) .reviews-proof {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof {
   margin-top: 30px;
 }
 
-body:is(.home-v2,.concierge-v2) .reviews-proof h3 {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof h3 {
   margin: 0;
   color: var(--ink);
   font-size: 1.16rem;
   line-height: 1.35;
 }
 
-body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-row {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-row {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 12px;
   margin-top: 16px;
 }
 
-body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-proof {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
@@ -918,25 +918,25 @@ body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof {
 }
 
 /* Trustpilot green, darkened for readable text on the white review card. */
-body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof.review-platform-trustpilot {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-proof.review-platform-trustpilot {
   color: #008558;
 }
 
-body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof:hover {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-proof:hover {
   border-color: var(--rust);
 }
 
-body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof:focus-visible {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-proof:focus-visible {
   outline: 3px solid var(--rust);
   outline-offset: 3px;
 }
 
-body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof span {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-proof span {
   min-width: 0;
   overflow-wrap: anywhere;
 }
 
-body:is(.home-v2,.concierge-v2) .reviews-proof-note {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof-note {
   margin: 12px 0 0;
   color: var(--muted);
   font-size: 0.88rem;
@@ -944,7 +944,7 @@ body:is(.home-v2,.concierge-v2) .reviews-proof-note {
 }
 
 @media (min-width: 721px) and (max-width: 1050px) {
-  body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-row {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-row {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
@@ -955,18 +955,18 @@ body:is(.home-v2,.concierge-v2) .reviews-proof-note {
     line-clamp: 6;
   }
 
-  body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-row {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-proof {
     padding: 12px;
     font-size: 0.85rem;
   }
 }
 
 /* Reviews trust row: make all five platform links easier to recognize. */
-body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof::after {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-proof::after {
   content: "↗";
   margin-left: auto;
   color: var(--rust);
@@ -974,14 +974,14 @@ body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof::after {
   line-height: 1;
 }
 
-body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof:hover span,
-body:is(.home-v2,.concierge-v2) .reviews-proof .review-platform-proof:focus-visible span {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-proof:hover span,
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .reviews-proof .review-platform-proof:focus-visible span {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
 /* Consistent review-link affordance across desktop and mobile. */
-body:is(.home-v2,.concierge-v2) .trust-review .trust-review-title-arrow {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-review .trust-review-title-arrow {
   display: inline;
   margin: 0 0 0 8px;
   color: #efb18e;
@@ -989,7 +989,7 @@ body:is(.home-v2,.concierge-v2) .trust-review .trust-review-title-arrow {
   font-weight: 800;
 }
 
-body:is(.home-v2,.concierge-v2) .trust-review .trust-review-heading strong {
+body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-review .trust-review-heading strong {
   text-decoration: underline;
   text-decoration-color: rgba(239, 177, 142, 0.6);
   text-decoration-thickness: 1px;
@@ -997,7 +997,7 @@ body:is(.home-v2,.concierge-v2) .trust-review .trust-review-heading strong {
 }
 
 @media (max-width: 650px) {
-  body:is(.home-v2,.concierge-v2) .trust-review .trust-review-heading {
+  body:is(.home-v2,.concierge-v2,.saigon-city-page) .trust-review .trust-review-heading {
     display: block;
     align-self: flex-start;
     min-height: 48px;
@@ -1427,4 +1427,21 @@ body.home-v2 .stories-section .story-index-card-body h3 {
 }
 @media(max-width:650px) {
   body.home-v2 .stories-section .story-index-grid { grid-template-columns:1fr; }
+}
+
+/* Signature Experiences: the city card leads without leaving an orphan on tablet. */
+@media (min-width: 1024px) {
+  body.home-v2 .featured-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 651px) and (max-width: 1023px) {
+  body.home-v2 .featured-cards .city-home-card {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  }
+}
+body.home-v2 .city-home-card .card-media img {
+  object-position: center 58%;
 }

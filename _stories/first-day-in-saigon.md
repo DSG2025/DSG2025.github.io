@@ -80,5 +80,5 @@ side_secondary_whatsapp: true
 <p>OG Saigon was founded by a fifth-generation Saigonese with roots in District 4. We prefer practical local context over a long list of must-sees. If you have two or three days and specific interests, <a class="text-link" href="/custom-trip/">build a day around what matters to you</a>, not around someone else's checklist.</p>
 <div class="story-related"><div class="eyebrow">Make arrival simple</div><h2>Start with the essentials</h2><div class="story-related-links">
 <a class="text-link" href="/transport/">Arrange airport pickup or private transport →</a>
-<a class="text-link" href="/experiences/saigon-city-tour/">Explore Saigon in a full day with a local guide →</a>
+<a class="text-link" href="/experiences/saigon-city-tour/">Saigon Through Local Eyes: a private full-day city tour →</a>
 </div></div>
