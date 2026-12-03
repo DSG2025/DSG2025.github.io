@@ -1,6 +1,8 @@
 ---
 layout: story
 published: true
+story_author: founder
+attribution_updated: "2026-12-03T21:45:05+07:00"
 homepage: false
 title: Saigon Doesn’t Stop When It Rains
 seo_title: Saigon Doesn’t Stop When It Rains | OG Saigon

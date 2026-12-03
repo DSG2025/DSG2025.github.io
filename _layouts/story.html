@@ -41,9 +41,9 @@
         "mainEntityOfPage":{{ site.url | append: page.url | jsonify }},
         "image":[{{ site.url | append: page.hero_image | jsonify }}],
         "datePublished":{% if page.og_published_time %}{{ page.og_published_time | jsonify }}{% else %}{{ page.date | date: "%Y-%m-%d" | jsonify }}{% endif %},
-        "dateModified":{% if page.og_modified_time %}{{ page.og_modified_time | jsonify }}{% else %}{{ page.modified | default: page.date | date: "%Y-%m-%d" | jsonify }}{% endif %},
+        "dateModified":{% if page.attribution_updated %}{{ page.attribution_updated | jsonify }}{% elsif page.og_modified_time %}{{ page.og_modified_time | jsonify }}{% else %}{{ page.modified | default: page.date | date: "%Y-%m-%d" | jsonify }}{% endif %},
         "author":{% if page.story_author == 'founder' %}{"@id":{{ site.data.entity.founder["@id"] | jsonify }},"@type":"Person","name":{{ site.data.entity.founder.name | jsonify }},"url":{{ site.data.entity.founder.url | jsonify }}}{% else %}{"@id":{{ site.data.entity.organization["@id"] | jsonify }}}{% endif %},
-        "publisher":{"@id":"https://ogsaigon.com/#organization"},
+        "publisher":{"@id":{{ site.data.entity.organization["@id"] | jsonify }}},
         "inLanguage":"en"
       },
       {
@@ -84,7 +84,7 @@
   <section class="section paper">
     <div class="wrap story-article-layout">
       <article class="story-article">
-        {% if page.story_author == 'founder' and page.story_credit_inline != true %}<p class="muted"><small>By <a class="text-link" href="/meet-duy/" rel="author">the founder</a> · Professional tourism experience since 2017</small></p>{% endif %}
+        {% if page.story_author == 'founder' and page.story_credit_inline != true %}{% include story-author-byline.html %}{% endif %}
         {% if page.last_checked %}<p class="muted"><small>Last checked <time datetime="{{ page.last_checked | date: '%Y-%m-%d' }}">{{ page.last_checked | date: '%B %-d, %Y' }}</time></small></p>{% endif %}
         {{ content }}
       </article>

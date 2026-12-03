@@ -31,6 +31,11 @@
       "https://www.instagram.com/ogsaigon.co/"
     ]
   },
+  "storyByline": {
+    "role": "Founder of OG Saigon",
+    "credential": "Licensed international tour guide",
+    "tourismSince": 2017
+  },
   "founder": {
     "@type": "Person",
     "@id": "https://ogsaigon.com/meet-duy/#person",

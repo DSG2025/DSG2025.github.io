@@ -1,6 +1,8 @@
 ---
 layout: story
 published: true
+story_author: founder
+attribution_updated: "2026-12-03T21:45:05+07:00"
 title: Chợ Lớn beyond the landmarks.
 seo_title: 'Cholon Saigon: Bình Tây Market, Temples & Old Lanes | OG Saigon'
 description: 'A first-hand guide to Chợ Lớn in Ho Chi Minh City: Bình Tây Market, Chinese-Vietnamese temples, local food,

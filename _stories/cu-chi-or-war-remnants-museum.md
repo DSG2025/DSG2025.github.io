@@ -1,6 +1,8 @@
 ---
 layout: story
 published: true
+story_author: founder
+attribution_updated: "2026-12-03T21:45:05+07:00"
 title: "Cu Chi Tunnels or War Remnants Museum first?"
 seo_title: "Cu Chi Tunnels or War Remnants Museum First? | OG Saigon"
 description: "Visit Cu Chi or the War Remnants Museum first? Compare both sites, choose one if short on time and plan a realistic day around museum closing hours."

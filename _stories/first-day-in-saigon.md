@@ -1,6 +1,8 @@
 ---
 layout: story
 published: true
+story_author: founder
+attribution_updated: "2026-12-03T21:45:05+07:00"
 title: "First day in Saigon: a local guide to your first 24 hours"
 seo_title: "First Day in Saigon: A Local Guide to Your First 24 Hours"
 description: "Arriving in Saigon? A local guide to SGN airport terminals, hotel check-in, traffic, mobile data and gentle first-day plans for morning, afternoon or night."

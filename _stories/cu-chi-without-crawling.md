@@ -1,6 +1,8 @@
 ---
 layout: story
 published: true
+story_author: founder
+attribution_updated: "2026-12-03T21:45:05+07:00"
 title: "Cu Chi Tunnels without crawling: is it worth visiting?"
 seo_title: "Cu Chi Tunnels Without Crawling: Is It Worth Visiting? | OG Saigon"
 description: "Is Cu Chi worth visiting if you skip the crawl? What you can see above ground at Ben Duoc, accessibility limits, effort and when to skip the trip."

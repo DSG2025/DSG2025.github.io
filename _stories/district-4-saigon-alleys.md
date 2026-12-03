@@ -1,6 +1,8 @@
 ---
 layout: story
 published: true
+story_author: founder
+attribution_updated: "2026-12-03T21:45:05+07:00"
 homepage: true
 title: "Inside Saigon’s District 4 Alleys: Underworld Legends and the Neighborhood I Call Home"
 seo_title: "District 4 Saigon Alleys, Năm Cam & Local Life | OG Saigon"

@@ -6,5 +6,5 @@ permalink: /sitemap.xml
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {% for entry in site.data.page_lastmods %}  <url><loc>{{ site.url }}{{ entry.path }}</loc><lastmod>{{ entry.lastmod }}</lastmod></url>
 {% endfor %}{% assign sorted_stories = site.stories | where: "published", true | sort: "date" | reverse %}
-{% for story in sorted_stories %}  <url><loc>{{ site.url }}{{ story.url }}</loc><lastmod>{{ story.modified | default: story.date | date: "%Y-%m-%d" }}</lastmod></url>
+{% for story in sorted_stories %}  <url><loc>{{ site.url }}{{ story.url }}</loc><lastmod>{{ story.attribution_updated | default: story.modified | default: story.date | date: "%Y-%m-%d" }}</lastmod></url>
 {% endfor %}</urlset>

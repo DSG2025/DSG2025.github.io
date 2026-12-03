@@ -1,0 +1,3 @@
+{%- assign founder = site.data.entity.founder -%}
+{%- assign byline = site.data.entity.storyByline -%}
+<p class="muted story-byline"><small>By <a class="text-link" href="{{ founder.url | remove_first: site.url | escape }}" rel="author">{{ founder.name | escape }}</a>, {{ byline.role | escape }}<br>{{ byline.credential | escape }} · In tourism since&nbsp;{{ byline.tourismSince }}{% if include.note %}<br>{{ include.note }}{% endif %}</small></p>

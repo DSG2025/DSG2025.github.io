@@ -2,6 +2,7 @@
 layout: story
 published: true
 story_author: founder
+attribution_updated: "2026-12-03T21:45:05+07:00"
 story_credit_inline: true
 homepage: false
 title: "One Saigon. Four Ways to Explore It."
@@ -36,7 +37,7 @@ side_primary_label: "Build My Own Day"
 side_primary_url: /custom-trip/
 ---
 
-<p class="muted"><small>Field notes from <a class="text-link" href="/meet-duy/" rel="author">OG Saigon's local founder</a>, whose family has roots in District 4. These are real guest journeys, not fixed tour packages. Professional tourism experience since 2017.</small></p>
+{% include story-author-byline.html note='Field notes with family roots in District 4. These are real guest journeys, not fixed tour packages.' %}
 
 Four groups of visitors. Four quite different ideas of what a good day should feel like.
 
