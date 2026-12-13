@@ -359,3 +359,48 @@
     object-fit: contain;
   }
 }
+
+/* Giving Back to Saigon: preserve deliberate crops and intrinsic proportions.
+   Scoped to this story; existing Story frames and typography remain unchanged. */
+.community-story-hero .page-hero-grid > img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+.story-article .community-story-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 34px 0 42px;
+  align-items: start;
+}
+.story-article .community-story-gallery figure {
+  margin: 0;
+  min-width: 0;
+}
+.story-article .community-story-gallery figure > img,
+.story-article .community-story-photo > img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+.story-article .community-story-photo--portrait {
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.story-article .community-story-gallery figcaption,
+.story-article .community-story-photo figcaption {
+  line-height: 1.55;
+}
+@media (max-width: 650px) {
+  .story-article .community-story-gallery {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    margin: 28px 0 34px;
+  }
+}

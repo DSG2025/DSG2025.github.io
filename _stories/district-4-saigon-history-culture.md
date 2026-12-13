@@ -395,6 +395,8 @@ The alleys are shared living spaces. Do not block entrances, assume a private do
 
 ## Explore More of Local Saigon
 
+- [Giving Back to Saigon](/stories/giving-back-to-saigon/) shares a small community initiative and our connection to the people who work on the city's streets.
+
 - [Inside Saigon's District 4 Alleys](/stories/district-4-saigon-alleys/) explores the neighborhood's reputation and transformation.
 - [Hidden Saigon: Street Food, Seafood and Ex-Mafia Alley](/experiences/hidden-saigon/) brings local food, conversation and neighborhood streets together.
 - [Plan a private Saigon day with OG Saigon](/custom-trip/) if you would like to shape your experience around your interests.
