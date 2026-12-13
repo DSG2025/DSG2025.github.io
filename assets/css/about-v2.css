@@ -105,6 +105,12 @@ body.about-v3 .about-v3-vision .about-v3-copy {grid-column:2;grid-row:1}
 body.about-v3 .about-v3-vision-media {grid-column:1;grid-row:1}
 body.about-v3 .about-v3-vision h2 {color:#fffaf0}
 body.about-v3 .about-v3-vision .about-v3-chapter {color:#f2bc92}
+/* Keep editorial links legible against the dark vision section. */
+body.about-v3 .about-v3-vision .about-v3-story-link,
+body.about-v3 .about-v3-vision .about-v3-story-link:visited {color:#f2bc92}
+body.about-v3 .about-v3-vision .about-v3-story-link:hover {color:#fffaf0}
+body.about-v3 .about-v3-vision .about-v3-story-link:focus-visible {outline-color:#f2bc92}
+
 body.about-v3 .about-v3-vision .about-v3-copy p,
 body.about-v3 .about-v3-vision .about-v3-lead {color:#e2ede4}
 body.about-v3 .about-v3-vision-media img {aspect-ratio:4/3;box-shadow:-11px 12px 0 rgba(255,255,255,.12)}
