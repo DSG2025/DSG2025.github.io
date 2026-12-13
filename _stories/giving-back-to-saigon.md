@@ -7,6 +7,7 @@ homepage: false
 title: "Giving Back to Saigon: The People Behind Our Streets"
 seo_title: "Giving Back to Saigon: Supporting Street Workers | OG Saigon"
 description: "How OG Saigon supports local street workers in Ho Chi Minh City through a small community initiative, rooted in local life and responsible travel."
+# Founder review only: align publication fields and Stories index lastmod with the confirmed release date.
 date: 2026-12-13T09:00:00+07:00
 modified: "2026-12-13"
 og_published_time: "2026-12-13T09:00:00+07:00"
@@ -47,11 +48,7 @@ image_credit: "OG Saigon"
 
 {% include story-author-byline.html note='A first-hand account of our community activity on December 12, 2026. Photographs by OG Saigon.' %}
 
-On the evening of December 12, 2026, OG Saigon went out onto the streets of Saigon to distribute small bags of everyday food essentials to people working on the streets.
-
-Each bag contained instant noodles, salt, MSG and soy sauce. Simple ingredients commonly found in Vietnamese kitchens, but practical things that people can use in their daily lives.
-
-It was a small, independent community initiative and a reflection of what giving back to our hometown means to us.
+We packed things people could use in their own kitchens, loaded them onto a motorbike and went out into the city. For me, it was a small way to give something back to the place I call home.
 
 ## The People Who Keep Saigon Moving
 
@@ -73,8 +70,6 @@ They are not simply background characters in a travel experience. They are peopl
 </figure>
 
 ## A Small Evening on Two Wheels
-
-On December 12, we prepared bags of food essentials, loaded them onto a motorbike and headed out into the city.
 
 There was no elaborate event or formal ceremony. Just bags of practical supplies and some time spent on the streets.
 
@@ -172,7 +167,7 @@ Choosing locally owned businesses is another way to help keep economic activity 
 
 ### Is OG Saigon a charity or nonprofit organization?
 
-No. OG Saigon is an independent local business, not a charity or nonprofit organization. This community activity is a voluntary initiative reflecting our values and connection to our hometown.
+No. OG Saigon is an independent local business, not a charity or nonprofit organization. This was a voluntary community activity, not a fundraiser or a tour.
 
 ## The City We Call Home
 

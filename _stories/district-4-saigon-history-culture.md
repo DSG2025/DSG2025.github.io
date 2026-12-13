@@ -9,9 +9,9 @@ title: "District 4, Saigon: The Neighborhood Behind the Stories"
 seo_title: "District 4 Saigon: History, Culture & Local Life | OG Saigon"
 description: "Discover District 4 in Saigon through its port history, Xóm Chiếu market, alleys, food and everyday culture. Explore Ho Chi Minh City through local eyes."
 date: 2026-11-09T09:00:00+07:00
-modified: "2026-12-13"
+modified: "2026-11-09"
 og_published_time: "2026-11-09T09:00:00+07:00"
-og_modified_time: "2026-12-13T09:00:00+07:00"
+og_modified_time: "2026-11-09T09:00:00+07:00"
 og_image: /assets/images/story-posters/district4-story-og-1200x630.jpg
 og_alt: "OG Saigon illustrated poster for District 4, Saigon: The Neighborhood Behind the Stories"
 og_width: 1200
