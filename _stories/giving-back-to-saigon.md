@@ -22,12 +22,12 @@ hero_alt: "Motorbike carrying bags of food essentials for street workers in Saig
 hero_width: 1100
 hero_height: 1100
 card_image: /assets/images/community/og-saigon-community-support-card.webp
-card_alt: "Bags of food essentials on a motorbike in Saigon"
+card_alt: "Illustrated OG Saigon story poster: Giving Back to Saigon, The People Behind Our Streets"
 card_width: 1120
 card_height: 700
 card_cta: "Read the story"
 og_image: /assets/images/community/og-saigon-community-support-og.jpg
-og_alt: "Bags of everyday food essentials on a motorbike during OG Saigon's community initiative"
+og_alt: "Illustrated Giving Back to Saigon poster depicting street workers and a gift of everyday food essentials"
 og_width: 1200
 og_height: 630
 index_excerpt: "A small evening on two wheels, sharing everyday essentials with Saigon's street workers and reflecting on what it means to give back to the city we call home."
