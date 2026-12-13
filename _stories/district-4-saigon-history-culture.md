@@ -9,9 +9,9 @@ title: "District 4, Saigon: The Neighborhood Behind the Stories"
 seo_title: "District 4 Saigon: History, Culture & Local Life | OG Saigon"
 description: "Discover District 4 in Saigon through its port history, Xóm Chiếu market, alleys, food and everyday culture. Explore Ho Chi Minh City through local eyes."
 date: 2026-11-09T09:00:00+07:00
-modified: "2026-11-09"
+modified: "2026-12-13"
 og_published_time: "2026-11-09T09:00:00+07:00"
-og_modified_time: "2026-11-09T09:00:00+07:00"
+og_modified_time: "2026-12-13T09:00:00+07:00"
 og_image: /assets/images/story-posters/district4-story-og-1200x630.jpg
 og_alt: "OG Saigon illustrated poster for District 4, Saigon: The Neighborhood Behind the Stories"
 og_width: 1200
@@ -394,6 +394,8 @@ Yes. A knowledgeable local guide or host can put historic streets, food and ever
 The alleys are shared living spaces. Do not block entrances, assume a private doorway is open to the public or photograph residents without permission. Respectful observation matters more than collecting images.
 
 ## Explore More of Local Saigon
+
+- [Giving Back to Saigon](/stories/giving-back-to-saigon/) shares a small community initiative and our connection to the people who work on the city's streets.
 
 - [Inside Saigon's District 4 Alleys](/stories/district-4-saigon-alleys/) explores the neighborhood's reputation and transformation.
 - [Hidden Saigon: Street Food, Seafood and Ex-Mafia Alley](/experiences/hidden-saigon/) brings local food, conversation and neighborhood streets together.

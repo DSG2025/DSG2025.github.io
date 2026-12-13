@@ -36,7 +36,7 @@
     "@context":"https://schema.org",
     "@graph":[
       {
-        "@type":"Article",
+        "@type":{{ page.schema_type | default: "Article" | jsonify }},
         "headline":{{ page.title | jsonify }},
         "description":{{ page.description | jsonify }},
         "mainEntityOfPage":{{ site.url | append: page.url | jsonify }},
