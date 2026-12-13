@@ -88,10 +88,16 @@ We stopped along the way to offer them to people working that evening.
 
 The photographs from that night capture ordinary moments of Saigon life: plastic bags filled with groceries, a familiar motorbike, roadside restaurants, working people and brief encounters under the streetlights.
 
-<figure class="community-story-photo">
-  <img src="/assets/images/community/og-saigon-supporting-street-workers.webp" width="900" height="900" alt="A bag of food essentials being handed to a street worker in Saigon" loading="lazy" decoding="async">
-  <figcaption>A small hand-to-hand exchange on the streets of Saigon.</figcaption>
-</figure>
+<div class="community-story-gallery">
+  <figure>
+    <img src="/assets/images/community/og-saigon-food-gift-street-worker-01.webp" width="960" height="720" alt="Hands passing a bag of everyday food essentials to a street worker beside a parked car in Saigon" loading="lazy" decoding="async">
+    <figcaption>Sharing everyday essentials with a street worker in Saigon.</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/community/og-saigon-food-gift-street-worker-02.webp" width="960" height="720" alt="A street worker receiving a bag of food essentials on a Saigon sidewalk at night" loading="lazy" decoding="async">
+    <figcaption>Another hand-to-hand exchange on December 12, 2026.</figcaption>
+  </figure>
+</div>
 
 There was nothing particularly extraordinary about the evening.
 
