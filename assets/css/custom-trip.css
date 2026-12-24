@@ -41,6 +41,20 @@ body.custom-trip-page .custom-contact-copy {flex:0 0 38%;min-width:0}
 body.custom-trip-page .custom-contact-copy h2 {font-size:clamp(2.3rem,4vw,3.8rem)}
 body.custom-trip-page .custom-contact-copy .btn {margin-top:16px}
 body.custom-trip-page .custom-contact-copy > p:not(.lead,.prefill-note) {color:var(--muted);margin-top:20px}
+body.custom-trip-page .custom-contact-copy > p a {
+  color:var(--rust);
+  font-weight:600;
+  text-decoration:underline;
+  text-decoration-thickness:0.08em;
+  text-underline-offset:0.18em;
+}
+body.custom-trip-page .custom-contact-copy > p a:is(:hover,:focus-visible) {
+  text-decoration-thickness:0.14em;
+}
+body.custom-trip-page .custom-contact-copy > p a:focus-visible {
+  outline:2px solid currentColor;
+  outline-offset:3px;
+}
 body.custom-trip-page .custom-builder-form {flex:1 1 auto;min-width:0;padding:clamp(20px,3vw,32px)}
 body.custom-trip-page .custom-builder-form .form-grid > .field {min-width:0}
 body.custom-trip-page .custom-builder-form input[type=date] {min-width:0;width:100%;max-width:100%}
