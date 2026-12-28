@@ -8,7 +8,7 @@ title: "Inside Saigon’s District 4 Alleys: Underworld Legends and the Neighbor
 seo_title: "District 4 Saigon Alleys, Năm Cam & Local Life | OG Saigon"
 description: "Explore Saigon’s old District 4 alleys with a fifth-generation local: Năm Cam, underground gambling, neighborhood change and everyday life today."
 date: 2026-09-28T00:00:00+07:00
-modified: "2026-09-28"
+modified: "2026-12-28"
 category: "Local Saigon"
 eyebrow: "A local story from old District 4"
 lead: "My family has lived in this part of Saigon for five generations. District 4 was once feared for gangsters and gambling. I know it first as home."
@@ -207,6 +207,7 @@ The personal reflections in this article are mine. Historical details are based 
   <div class="eyebrow">Keep exploring</div>
   <h2>See the Saigon behind the main roads</h2>
   <div class="story-related-links">
+    <a class="text-link" href="/stories/family-lunch-district-4-saigon/">Lunch at my grandmother’s table →</a>
     <a class="text-link" href="/experiences/hidden-saigon/">Explore Hidden Saigon →</a>
     <a class="text-link" href="/custom-trip/">Build a private Saigon day →</a>
     <a class="text-link" href="/meet-duy/">Meet the OG →</a>
