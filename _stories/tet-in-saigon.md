@@ -88,24 +88,32 @@ og_height: 630
 <p>Then look at the two long bundles on the table. That’s <em>bánh tét</em>, a southern favourite made with sticky rice wrapped in leaves. A common savoury version has mung beans and pork inside. When you cut across the roll, each slice gets a little of everything. If you’ve seen square <em>bánh chưng</em> elsewhere in Vietnam, you’ll recognise the family resemblance.</p>
 <p>Food can also be set out as an offering. Many families light incense and remember relatives who have passed away. Each household does things a little differently. If you spot a table like this through an open gate, give the family their space.</p>
 <h2 id="what-should-i-look-for-at-a-tết-fair">What should I look for at a Tết fair?</h2>
-<p><img src="/assets/images/tet-in-saigon/to-he.webp" width="1136" height="720" loading="lazy" decoding="async" alt="Rows of colourful tò he figures, including dragons on bamboo sticks, at a festive stall." /></p>
-<p><em>Try following one dragon from its nose to the end of its tail.</em></p>
+<figure class="community-story-photo">
+  <img src="/assets/images/tet-in-saigon/to-he.webp" width="1136" height="720" loading="lazy" decoding="async" alt="Rows of colourful tò he figures, including dragons on bamboo sticks, at a festive stall." />
+  <figcaption>Try following one dragon from its nose to the end of its tail.</figcaption>
+</figure>
 <p>These little figures are called <em>tò he</em>. An artisan shapes coloured rice dough into animals, flowers and characters. If someone is making one, stay for a minute. Watch how a tiny pinch of dough becomes a tooth, an eyebrow or a curl of cloud. It’s a lovely stop with children, especially if you let them spot the details first.</p>
-<p><img src="/assets/images/tet-in-saigon/calligraphy.webp" width="870" height="1160" loading="lazy" decoding="async" alt="A visitor seated at a calligraphy stall surrounded by lanterns, brushes and red paper." /></p>
-<p><em>If you could take home one word for the coming year, which would you choose?</em></p>
+<figure class="community-story-photo community-story-photo--portrait">
+  <img src="/assets/images/tet-in-saigon/calligraphy.webp" width="870" height="1160" loading="lazy" decoding="async" alt="A visitor seated at a calligraphy stall surrounded by lanterns, brushes and red paper." />
+  <figcaption>If you could take home one word for the coming year, which would you choose?</figcaption>
+</figure>
 <p>That’s the question I’d ask you at a calligraphy stall. The custom of <em>xin chữ</em> is to ask for a word or character that expresses a wish. You might choose <em>an</em> for peace or <em>phúc</em> for blessings. Ask the calligrapher what they would choose for someone starting a new job, getting married or moving far from home.</p>
 <p>These are the kinds of stalls worth looking out for at seasonal fairs. The mix of artisans changes by venue and date.</p>
 <h2 id="why-is-everybody-dressed-up-for-photos">Why is everybody dressed up for photos?</h2>
-<p><img src="/assets/images/tet-in-saigon/ao-dai.webp" width="870" height="1160" loading="lazy" decoding="async" alt="Visitors and women in colourful áo dài posing together under a canopy of yellow blossoms." /></p>
-<p><em>A whole row of spring colours beneath a single canopy of yellow.</em></p>
+<figure class="community-story-photo community-story-photo--portrait">
+  <img src="/assets/images/tet-in-saigon/ao-dai.webp" width="870" height="1160" loading="lazy" decoding="async" alt="Visitors and women in colourful áo dài posing together under a canopy of yellow blossoms." />
+  <figcaption>A whole row of spring colours beneath a single canopy of yellow.</figcaption>
+</figure>
 <p>You’ll see friends and families out in <em>áo dài</em>, the long Vietnamese tunic worn over trousers, taking turns behind the camera. Sometimes the person doing the most work is the one stepping backwards through the crowd, trying to get everybody and the whole tree into the frame.</p>
 <p>There’s a useful phrase for what people are doing here. <em>Du xuân</em> means going out to enjoy the new spring. In Saigon, that can be as simple as putting on something nice, meeting friends and coming home with a photo together.</p>
 <p>You can join in, too. Wear something comfortable, wait your turn at a busy spot and ask before including someone in your portrait. If you’re looking for a way to start a conversation, offer to take the picture so the family photographer gets to be in it.</p>
 <h2 id="what-do-i-say-and-should-i-bring-a-red-envelope">What do I say, and should I bring a red envelope?</h2>
 <p><strong>“Chúc mừng năm mới!”</strong> means “Happy New Year!” If you’d like to add a wish for good health, say <strong>“Chúc bạn nhiều sức khỏe.”</strong></p>
 <p>For someone your parents’ age, try “Chúc cô nhiều sức khỏe” (to a woman) or “Chúc chú nhiều sức khỏe” (to a man).</p>
-<p><img src="/assets/images/tet-in-saigon/li-xi.webp" width="653" height="1160" loading="lazy" decoding="async" alt="Packets of red and gold lì xì envelopes laid out at a market stall." /></p>
-<p><em>Choosing the envelope is part of the fun. Look at how many designs fit on one little counter.</em></p>
+<figure class="community-story-photo community-story-photo--portrait">
+  <img src="/assets/images/tet-in-saigon/li-xi.webp" width="653" height="1160" loading="lazy" decoding="async" alt="Packets of red and gold lì xì envelopes laid out at a market stall." />
+  <figcaption>Choosing the envelope is part of the fun. Look at how many designs fit on one little counter.</figcaption>
+</figure>
 <p><em>Lì xì</em> is lucky money given with a New Year wish, often to children and sometimes to elders. You don’t need to carry envelopes to hand out to strangers. If friends invite you over and you’d like to bring some for their children, ask your hosts what feels right in their family.</p>
 <p>One custom worth knowing before you drop by is <em>xông đất</em>. Some households attach special meaning to the first person to enter their home in the new year. Even if you’re close friends, let them suggest a good time to visit.</p>
 <h2 id="how-would-i-spend-a-free-morning-in-saigon-during-tết">How would I spend a free morning in Saigon during Tết?</h2>
